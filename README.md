@@ -6,6 +6,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
 
+> **New Empirical Report:** Read the [**614-Store US Shopify ScriptTag Benchmark (March 1, 2027)**](./BENCHMARK-MARCH-2027.md) - 44.8% of live US Shopify stores still expose `asyncLoad` blocks, 39.3% carry at least one dying third-party ScriptTag (4.11 avg per affected store), and 86.3% of affected stores score CRITICAL/HIGH risk. 100% anonymized aggregate data.
+
 ## Why March 1, 2027 Matters
 
 Shopify is deprecating legacy ScriptTag injection on storefronts on **March 1, 2027**. Any app still loading JavaScript through Shopify's `asyncLoad` array risks silently breaking after the shutdown:
