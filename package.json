@@ -1,0 +1,49 @@
+{
+  "name": "shopify-scripttag-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit Shopify storefronts for legacy asyncLoad ScriptTags ahead of the March 1, 2027 shutdown.",
+  "type": "module",
+  "bin": {
+    "shopify-scripttag-audit": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./lib/scanner.mjs",
+    "./ssrf": "./lib/ssrf.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/scanner.test.mjs",
+    "start": "node ./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "shopify",
+    "shopify-dev",
+    "shopify-app",
+    "scripttag",
+    "asyncload",
+    "theme-app-extension",
+    "web-pixel",
+    "audit",
+    "ecommerce",
+    "cli",
+    "zero-dependencies"
+  ],
+  "author": "Carthage Systems <ops@carthagesystems.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/carthagesys/shopify-scripttag-audit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carthagesys/shopify-scripttag-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/carthagesys/shopify-scripttag-audit/issues"
+  }
+}
